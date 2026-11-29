@@ -34,7 +34,7 @@
 
 ## 🚀 Experience
 
-### 🔹 BCSD Lab Data Analyst 트랙 Regular (2026.01 ~ 현재)
+### 🔹 BCSD Lab Data Analyst 트랙
 
 * 대학생 커뮤니티 앱 **[KOIN](https://koreatech.in/)** 사용자 행동 로그 기반 서비스 데이터 분석
 * 사용자 세그먼트 및 Retention 분석
@@ -42,6 +42,7 @@
 * Tableau 기반 핵심 지표 및 서비스 현황 대시보드 구축
 * 데이터 기반 서비스 개선 인사이트 도출
 
+> **Regular (2026.01 ~ 현재)**  
 > **DA 트랙 Leader (2026.11 ~ 현재)**
 
 ---
