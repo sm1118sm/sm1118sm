@@ -36,6 +36,8 @@
 
 ### 🔹 BCSD Lab Data Analyst 트랙 Regular (2026.01 ~ 현재)
 
+**DA 트랙 Leader (2026.11 ~ 현재)**
+
 * 대학생 커뮤니티 앱 **[KOIN](https://koreatech.in/)** 사용자 행동 로그 기반 서비스 데이터 분석
 * 사용자 세그먼트 및 Retention 분석
 * 이벤트 로그 설계 및 검수 프로세스 참여
@@ -157,3 +159,4 @@
 [![Tistory Blog](https://img.shields.io/badge/Tistory-FF5A00?style=for-the-badge&logo=tistory&logoColor=white)](https://sm021118.tistory.com/)
 [![Naver Blog](https://img.shields.io/badge/Naver_Blog-03C75A?style=for-the-badge&logo=naver&logoColor=white)](https://blog.naver.com/sm021118)
 [![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white)](https://www.notion.so/3050221954bc8019802ae9c483805c7d)
+
