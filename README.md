@@ -122,7 +122,7 @@
 
 `JavaScript` `Node.js` `Express` `MySQL 8.4` `Kakao Maps API` `Aiven` `Vercel` `GitHub Actions`
 
-🔗 **[소스 코드](https://github.com/sm1118sm/DatabaseProject)** · **[ERD·논리적 설계](https://studycafe-tan.vercel.app/erd/)** · **[물리적 설계서](https://studycafe-tan.vercel.app/design/)**
+🔗 **[소스 코드](https://github.com/sm1118sm/DatabaseProject)**
 
 > 카페 이름·주소·위치는 카카오맵 정보이며, 요금·좌석 수·일부 평점과 후기는 학습·시연용 데이터입니다. 휴대폰 인증과 결제는 모의 처리하며, 실제 매장 예약이나 결제는 발생하지 않습니다.
 
